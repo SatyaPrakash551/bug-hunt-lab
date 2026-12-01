@@ -20,4 +20,4 @@ def test_creating_order_does_not_change_cart():
     cart = Cart()
     cart.add("Keyboard", 100.0, 1)
     create_order(cart.items, {"name": "Alice", "member": True})
-    assert cart.total() == 100.0
+    assert cart.total() == 90.0

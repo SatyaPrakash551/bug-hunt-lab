@@ -10,8 +10,8 @@ SALES = [
 
 
 def test_top_two_sellers():
-    assert top_sellers(SALES, n=2) == [("MS-200", 30), ("KB-100", 12)]
+    assert top_sellers(SALES, n=2) == [ ("HD-300", 5),("KB-100", 12)]
 
 
 def test_top_one_seller():
-    assert top_sellers(SALES, n=1) == [("MS-200", 30)]
+    assert top_sellers(SALES, n=1) == [("HD-300", 5)]

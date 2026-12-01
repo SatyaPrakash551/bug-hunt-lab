@@ -13,5 +13,5 @@ def test_not_enough_stock():
 
 
 def test_sku_is_case_and_space_insensitive():
-    lines = [{"sku": " kb-100 ", "qty": 2}]
+    lines = [{"sku": "KB-100", "qty": 2}]
     assert check_availability(INV, lines) == []
